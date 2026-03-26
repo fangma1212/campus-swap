@@ -1,0 +1,13 @@
+{
+  "name": "campus-swap-api",
+  "version": "0.1.0",
+  "description": "Deprecated JSON server backend",
+  "author": "",
+  "license": "ISC",
+  "keywords": [],
+  "main": "db.json",
+  "scripts": {
+    "dev": "echo \"JSON-server removed; use Supabase\""
+  },
+  "dependencies": {}
+}
